@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Portofolio</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f0f0f0;
+            padding: 20px;
+        }
+
+        .container {
+            width: 800px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border: 1px solid #ccc;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Bagian Judul Atas */
+        .header-title {
+            padding: 15px 20px 10px 20px;
+        }
+
+        .header-title h1 {
+            font-size: 20px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: #222;
+        }
+
+        /* Bagian Banner & Navigasi */
+        .banner {
+            height: 200px;
+            background-image: url('https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=800&q=80');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        .navbar {
+            display: flex;
+            background-color: rgba(0, 0, 0, 0.65);
+            padding: 8px 15px;
+            gap: 10px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-size: 13px;
+            padding: 6px 18px;
+            border: 1px solid #888;
+            background-color: rgba(255, 255, 255, 0.1);
+            transition: background 0.3s;
+        }
+
+        .navbar a:hover {
+            background-color: rgba(255, 255, 255, 0.3);
+        }
+
+        /* Bagian Konten Utama (Sidebar + Main) */
+        .content-wrapper {
+            display: flex;
+        }
+
+        /* Kolom Kiri (Sidebar) */
+        .sidebar {
+            width: 32%;
+            background-color: #2c2f36;
+            color: #e0e0e0;
+            padding: 20px;
+        }
+
+        .sidebar h3 {
+            font-size: 14px;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #ffffff;
+        }
+
+        .sidebar p {
+            font-size: 12px;
+            line-height: 1.6;
+            text-align: justify;
+        }
+
+        /* Kolom Kanan (Main Content) */
+        .main {
+            width: 68%;
+            background-color: #e6e6e6;
+            padding: 25px 20px;
+        }
+
+        /* 4 Kotak Pendidikan (SD, SMP, SMA, S1) */
+        .edu-boxes {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .box {
+            flex: 1;
+            min-height: 85px;
+            background-color: #1e6091; /* Warna biru pada kotak */
+            border: 3px solid #123c5c; /* Garis tepi biru tua */
+            color: white;
+            display: flex;
+            flex-direction: column; /* Menyusun jenjang dan nama sekolah secara vertikal */
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 8px 6px;
+        }
+
+        .box .jenjang {
+            font-weight: bold;
+            font-size: 15px;
+            margin-bottom: 4px;
+        }
+
+        .box .nama-sekolah {
+            font-size: 11px;
+            font-weight: normal;
+            color: #e0f2fe;
+            line-height: 1.2;
+        }
+
+        .main p {
+            font-size: 12px;
+            line-height: 1.6;
+            color: #333;
+            text-align: justify;
+        }
+
+        /* Bagian Footer */
+        .footer {
+            background-color: #1f1f1f;
+            color: #cccccc;
+            text-align: center;
+            padding: 12px;
+            font-size: 11px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Judul Halaman -->
+        <div class="header-title">
+            <h1>WEB PORTOFOLIO</h1>
+        </div>
+
+        <!-- Banner Gambar & Menu Navigasi -->
+        <div class="banner">
+            <nav class="navbar">
+                <a href="#">Home</a>
+                <a href="#">Profil</a>
+                <a href="#">Galeri</a>
+                <a href="#">Kontak</a>
+            </nav>
+        </div>
+
+        <!-- Konten Utama 2 Kolom -->
+        <div class="content-wrapper">
+            <!-- Sidebar Kiri -->
+            <aside class="sidebar">
+                <h3>TENTANG AKU</h3>
+                <p>
+                    Halo! Saya ega mazaya putra seorang pelajar dan pengembang web pemula yang sedang mempelajari dasar-dasar pembuatan halaman website menggunakan HTML dan CSS. Melalui halaman portofolio ini, saya mendokumentasikan perjalanan belajar serta riwayat pendidikan yang telah saya tempuh.
+                </p>
+            </aside>
+
+            <!-- Konten Kanan -->
+            <main class="main">
+                <div class="edu-boxes">
+                    <div class="box">
+                        <span class="jenjang">SD</span>
+                        <span class="nama-sekolah">MIN 3 madiun</span>
+                    </div>
+                    <div class="box">
+                        <span class="jenjang">SMP</span>
+                        <span class="nama-sekolah">MTSN 2 madiun</span>
+                    </div>
+                    <div class="box">
+                        <span class="jenjang">SMA</span>
+                        <span class="nama-sekolah">MAN 2 Madiun</span>
+                    </div>
+                    <div class="box">
+                        <span class="jenjang">S1</span>
+                        <span class="nama-sekolah">Universitas PGRI madiun</span>
+                    </div>
+                </div>
+                <p>
+                    <strong>Kisah Sekolahku :</strong> Perjalanan pendidikan saya dimulai dari bangku Sekolah Dasar hingga perguruan tinggi. Setiap jenjang memberikan banyak pengalaman berharga, pengetahuan baru, serta keterampilan yang membentuk kemampuan saya hingga saat ini.
+                </p>
+            </main>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            Copyright &copy; 2026 Web Portofolio tugas praktikum modul 5. All rights reserved.
+        </footer>
+    </div>
+
+</body>
+</html>
