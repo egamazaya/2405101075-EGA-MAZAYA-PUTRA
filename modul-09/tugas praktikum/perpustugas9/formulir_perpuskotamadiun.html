@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Formulir Perpustakaan Kota Madiun</title>
+</head>
+<body>
+    <h2>Formulir Peminjaman Perpustakaan Kota Madiun</h2>
+    <form action="simpan.php" method="post">
+        <table>
+            <tr><td>Nama</td><td><input type="text" name="nama" required></td></tr>
+            <tr><td>Alamat</td><td><textarea name="alamat" required></textarea></td></tr>
+            <tr><td>No HP</td><td><input type="text" name="no_hp" required></td></tr>
+            <tr><td>Judul Buku</td><td><input type="text" name="judul_buku" required></td></tr>
+            <tr><td>Tanggal Pinjam</td><td><input type="date" name="tgl_pinjam" required></td></tr>
+            <tr><td>Tanggal Kembali</td><td><input type="date" name="tgl_kembali" required></td></tr>
+            <tr><td></td><td><input type="submit" value="Simpan"></td></tr>
+        </table>
+    </form>
+    <p><a href="index.php">Lihat Data</a></p>
+</body>
+</html>
